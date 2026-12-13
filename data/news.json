@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月13日 22:29 JST",
+  "updated": "2026年12月14日 03:18 JST",
   "clouds": {
     "azure": [
       {
@@ -407,6 +407,16 @@
     ],
     "gcp": [
       {
+        "title": "December 13, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_13_2026",
+        "summary": "Google SecOps Feature Self-service migration of custom SOAR API calls to the Chronicle API Google SecOps now provides enhanced capabilities to perform self-service migration of custom API calls in…",
+        "date": "2026年12月13日",
+        "date_iso": "2026-12-13",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "GCP"
+      },
+      {
         "title": "December 11, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_11_2026",
         "summary": "Apigee Edge for Public Cloud Announcement Emergency maintenance of Management/Control Plane for Apigee Edge for Public Cloud on December 11, 2026. Emergency maintenance of Management/Control Plane…",
@@ -594,16 +604,6 @@
         "date_iso": "2026-11-20",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
-        "tag": "GCP"
-      },
-      {
-        "title": "November 19, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_19_2026",
-        "summary": "Agent Registry Feature Agent Registry supports Model Context Protocol (MCP) tool protocol-level metadata, including Identity-Aware Proxy (IAP) policy hints for tool enablement and human-in-the-loop…",
-        "date": "2026年11月19日",
-        "date_iso": "2026-11-19",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
         "tag": "GCP"
       }
     ],
