@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月13日 10:35 JST",
+  "updated": "2026年12月13日 22:29 JST",
   "clouds": {
     "azure": [
       {
@@ -345,26 +345,6 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
-        "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace,…",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
-        "summary": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs…",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
         "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
         "summary": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered…",
@@ -382,6 +362,26 @@
         "date_iso": "2026-12-10",
         "category": "ai-tag",
         "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+        "summary": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs…",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
+        "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace,…",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
