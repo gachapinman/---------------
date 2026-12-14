@@ -1,7 +1,17 @@
 {
-  "updated": "2026年12月14日 23:10 JST",
+  "updated": "2026年12月15日 04:56 JST",
   "clouds": {
     "azure": [
+      {
+        "title": "Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
+        "link": "https://azure.microsoft.com/updates?id=580100",
+        "summary": "Azure Database for PostgreSQL now offers storage autogrow for Premium SSD v2, helping you accommodate growing data volumes without manually resizing storage or interrupting your workload. Unlike…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AZURE"
+      },
       {
         "title": "Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
         "link": "https://azure.microsoft.com/updates?id=582477",
@@ -191,19 +201,39 @@
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "AZURE"
-      },
-      {
-        "title": "Generally Available: Use Azure Storage permissions in Azure AI Search and Foundry IQ",
-        "link": "https://azure.microsoft.com/updates?id=581303",
-        "summary": "Azure AI Search and Foundry IQ in Microsoft Foundry can use supported Azure Storage permissions to control access to search results.Once configured, search applications and AI agents return content…",
-        "date": "2026年11月25日",
-        "date_iso": "2026-11-25",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AZURE"
       }
     ],
     "aws": [
+      {
+        "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
+        "summary": "AWS Transit Gateway now supports Policy-Based Routing (PBR), giving network administrators granular control over how traffic is forwarded across their AWS network. With PBR, forwarding decisions can…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
+        "summary": "Amazon DynamoDB now supports converting an existing single-Region table that contains data into a global table with multi-Region strong consistency (MRSC). DynamoDB copies the existing data to the…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS CodeBuild now supports Lambda MicroVM compute",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
+        "summary": "AWS CodeBuild is a fully managed continuous integration service that compiles source code, runs tests, and produces software packages that are ready to deploy. AWS CodeBuild customers can now use…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
       {
         "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
@@ -345,23 +375,13 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
-        "summary": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered…",
+        "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
+        "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace,…",
         "date": "2026年12月10日",
         "date_iso": "2026-12-10",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Aurora DSQL now supports point-in-time recovery",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
-        "summary": "Amazon Aurora DSQL is a serverless, distributed SQL database built for the highest levels of availability and virtually unlimited scale. With point-in-time recovery (PITR), you can now restore your…",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
@@ -375,33 +395,13 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
-        "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace,…",
+        "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+        "summary": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered…",
         "date": "2026年12月10日",
         "date_iso": "2026-12-10",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS HealthOmics now supports G7 and G7e instances",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-g7-g7e-instances/",
-        "summary": "AWS HealthOmics now supports G7 and G7e instances, powered by NVIDIA RTX PRO 4500 and RTX PRO 6000 Blackwell Server Edition GPUs, respectively. Compared with G6 instances, G7 instances provide more…",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/",
-        "summary": "Amazon CloudFront now supports Network Load Balancers (NLBs) with TLS listeners as Amazon Virtual Private Cloud (Amazon VPC) origins. You can keep TLS-terminating NLBs in private subnets and connect…",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "network-tag",
-        "cat_label": "ネットワーク",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
         "tag": "AWS"
       }
     ],
@@ -409,11 +409,11 @@
       {
         "title": "December 14, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_14_2026",
-        "summary": "Dialogflow Breaking Starting December 14, 2026, Dialogflow CX no longer includes raw value authentication credentials (API keys, OAuth client secrets, bearer tokens, username/password, and static…",
+        "summary": "Bigtable Feature You can view query plan graphs and runtime statistics for your GoogleSQL for Bigtable queries in the Bigtable Studio query editor. Query plans help you analyze how Bigtable processes…",
         "date": "2026年12月14日",
         "date_iso": "2026-12-14",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
+        "category": "database-tag",
+        "cat_label": "データベース",
         "tag": "GCP"
       },
       {
@@ -609,6 +609,46 @@
     ],
     "oci": [
       {
+        "title": "Use wildcard domains for sandbox networking",
+        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/sandbox-networking-wildcards.htm",
+        "summary": "",
+        "date": "2026年12月11日",
+        "date_iso": "2026-12-11",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "OCI"
+      },
+      {
+        "title": "New tutorial: Deploy a LiteLLM gateway on OCI Generative AI",
+        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/deploy-litellm-tutorial.htm",
+        "summary": "",
+        "date": "2026年12月11日",
+        "date_iso": "2026-12-11",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "OCI"
+      },
+      {
+        "title": "Persistent file storage supports all hosted deployment replicas",
+        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/persistent-file-storage-all-replicas.htm",
+        "summary": "",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "storage-tag",
+        "cat_label": "ストレージ",
+        "tag": "OCI"
+      },
+      {
+        "title": "OCI Responses API supports four new imported models",
+        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/responses-api-for-imported-models-december-10-2026.htm",
+        "summary": "",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "OCI"
+      },
+      {
         "title": "Audit Collection Management for Target Database Groups in Oracle Data Safe",
         "link": "https://docs.oracle.com/iaas/releasenotes/data-safe/audit-collection.htm",
         "summary": "",
@@ -699,16 +739,6 @@
         "tag": "OCI"
       },
       {
-        "title": "HeatWave: New Shape, MySQL.512",
-        "link": "https://docs.oracle.com/iaas/releasenotes/mysql-database/heatwave-mysql512-new-shape.htm",
-        "summary": "",
-        "date": "2026年12月9日",
-        "date_iso": "2026-12-09",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "OCI"
-      },
-      {
         "title": "Console AI Availability in 32 Additional Regions",
         "link": "https://docs.oracle.com/iaas/releasenotes/console/consoleai-availability-dec-2026.htm",
         "summary": "",
@@ -716,6 +746,16 @@
         "date_iso": "2026-12-09",
         "category": "ai-tag",
         "cat_label": "AI / ML",
+        "tag": "OCI"
+      },
+      {
+        "title": "HeatWave: New Shape, MySQL.512",
+        "link": "https://docs.oracle.com/iaas/releasenotes/mysql-database/heatwave-mysql512-new-shape.htm",
+        "summary": "",
+        "date": "2026年12月9日",
+        "date_iso": "2026-12-09",
+        "category": "database-tag",
+        "cat_label": "データベース",
         "tag": "OCI"
       },
       {
@@ -764,46 +804,6 @@
         "summary": "",
         "date": "2026年12月2日",
         "date_iso": "2026-12-02",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
-      {
-        "title": "IPv6 Support in OC1 for Generative AI",
-        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/ipv6-support.htm",
-        "summary": "",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
-      {
-        "title": "IPv6 Support",
-        "link": "https://docs.oracle.com/iaas/releasenotes/oci/ipv6.htm",
-        "summary": "",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "OCI"
-      },
-      {
-        "title": "Ability to choose Autonomous Recovery Service as the backup destination in Oracle Database@Azure",
-        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-dedicated/adbd-recovery-service.htm",
-        "summary": "",
-        "date": "2026年11月24日",
-        "date_iso": "2026-11-24",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "OCI"
-      },
-      {
-        "title": "TP and TPURGENT Services for Autonomous AI Lakehouse",
-        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-dedicated/adbd-services-lakehouse.htm",
-        "summary": "",
-        "date": "2026年11月24日",
-        "date_iso": "2026-11-24",
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "OCI"
