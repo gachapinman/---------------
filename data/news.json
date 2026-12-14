@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月14日 10:22 JST",
+  "updated": "2026年12月14日 23:10 JST",
   "clouds": {
     "azure": [
       {
@@ -345,26 +345,6 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
-        "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace,…",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
-        "summary": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs…",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
         "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
         "summary": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered…",
@@ -382,6 +362,26 @@
         "date_iso": "2026-12-10",
         "category": "ai-tag",
         "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+        "summary": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs…",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
+        "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace,…",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
@@ -407,6 +407,16 @@
     ],
     "gcp": [
       {
+        "title": "December 14, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_14_2026",
+        "summary": "Dialogflow Breaking Starting December 14, 2026, Dialogflow CX no longer includes raw value authentication credentials (API keys, OAuth client secrets, bearer tokens, username/password, and static…",
+        "date": "2026年12月14日",
+        "date_iso": "2026-12-14",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "GCP"
+      },
+      {
         "title": "December 13, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_13_2026",
         "summary": "Google SecOps Feature Self-service migration of custom SOAR API calls to the Chronicle API Google SecOps now provides enhanced capabilities to perform self-service migration of custom API calls in…",
@@ -419,11 +429,11 @@
       {
         "title": "December 11, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_11_2026",
-        "summary": "Apigee Edge for Public Cloud Announcement Emergency maintenance of Management/Control Plane for Apigee Edge for Public Cloud on December 11, 2026. Emergency maintenance of Management/Control Plane…",
+        "summary": "Apigee API hub Feature Specification generation in API hub (Preview) API hub now supports specification generation under the Specification boost add-on, letting you automatically generate OpenAPI 3.x…",
         "date": "2026年12月11日",
         "date_iso": "2026-12-11",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "GCP"
       },
       {
@@ -595,16 +605,6 @@
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "GCP"
-      },
-      {
-        "title": "November 20, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_20_2026",
-        "summary": "Apigee hybrid Announcement v1.17.5 On November 20, 2026 we released an updated version of the Apigee hybrid software, v1.17.5. For information about upgrading, see Upgrading Apigee hybrid to v1.17.5…",
-        "date": "2026年11月20日",
-        "date_iso": "2026-11-20",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "GCP"
       }
     ],
     "oci": [
@@ -699,6 +699,16 @@
         "tag": "OCI"
       },
       {
+        "title": "HeatWave: New Shape, MySQL.512",
+        "link": "https://docs.oracle.com/iaas/releasenotes/mysql-database/heatwave-mysql512-new-shape.htm",
+        "summary": "",
+        "date": "2026年12月9日",
+        "date_iso": "2026-12-09",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "OCI"
+      },
+      {
         "title": "Console AI Availability in 32 Additional Regions",
         "link": "https://docs.oracle.com/iaas/releasenotes/console/consoleai-availability-dec-2026.htm",
         "summary": "",
@@ -719,16 +729,6 @@
         "tag": "OCI"
       },
       {
-        "title": "IoT Platform cost guidance and security updates",
-        "link": "https://docs.oracle.com/iaas/releasenotes/internet-of-things/update-12082026.htm",
-        "summary": "",
-        "date": "2026年12月8日",
-        "date_iso": "2026-12-08",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "OCI"
-      },
-      {
         "title": "Add Topic Management to OCI Generative AI Guardrails",
         "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/topic-management.htm",
         "summary": "",
@@ -746,6 +746,16 @@
         "date_iso": "2026-12-08",
         "category": "database-tag",
         "cat_label": "データベース",
+        "tag": "OCI"
+      },
+      {
+        "title": "IoT Platform cost guidance and security updates",
+        "link": "https://docs.oracle.com/iaas/releasenotes/internet-of-things/update-12082026.htm",
+        "summary": "",
+        "date": "2026年12月8日",
+        "date_iso": "2026-12-08",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
         "tag": "OCI"
       },
       {
@@ -791,16 +801,6 @@
       {
         "title": "TP and TPURGENT Services for Autonomous AI Lakehouse",
         "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-dedicated/adbd-services-lakehouse.htm",
-        "summary": "",
-        "date": "2026年11月24日",
-        "date_iso": "2026-11-24",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
-      {
-        "title": "Retain backups after database termination",
-        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-retain-backup.htm",
         "summary": "",
         "date": "2026年11月24日",
         "date_iso": "2026-11-24",
