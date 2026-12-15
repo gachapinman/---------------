@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月15日 04:56 JST",
+  "updated": "2026年12月15日 16:05 JST",
   "clouds": {
     "azure": [
       {
@@ -205,9 +205,39 @@
     ],
     "aws": [
       {
+        "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+        "summary": "Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+        "summary": "Amazon Cognito now provides version 10 of the Amazon Cognito Identity SDK for JavaScript. With it, you can add sign-up, sign-in, and session management to browser, server, and edge applications with…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
         "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
         "summary": "AWS Transit Gateway now supports Policy-Based Routing (PBR), giving network administrators granular control over how traffic is forwarded across their AWS network. With PBR, forwarding decisions can…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Network Firewall now detects Agentic Offensive Frameworks",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
+        "summary": "AWS Network Firewall active threat defense managed rule groups now include indicators of compromise (IoCs) for numerous Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike,…",
         "date": "2026年12月15日",
         "date_iso": "2026-12-15",
         "category": "ai-tag",
@@ -232,6 +262,76 @@
         "date_iso": "2026-12-15",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the…",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions",
+        "summary": "You can now create provisioned Amazon Managed Streaming for Apache Kafka (Amazon MSK) clusters with Express brokers in the AWS European Sovereign Cloud (Germany) region, on both M7g and AWS…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
+        "summary": "Starting today, the AWS assistant provides guidance based on public AWS knowledge to all AWS Management Console users, without requiring them to set up AWS Identity and Access Management (IAM)…",
+        "date": "2026年12月14日",
+        "date_iso": "2026-12-14",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
+        "summary": "Amazon Bedrock now adds in-region inference support for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK (London) Region. Customers in regulated industries, including financial services, healthcare,…",
+        "date": "2026年12月14日",
+        "date_iso": "2026-12-14",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Quick expands Generate Analysis to edit existing analyses with natural language",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-edit-analysis/",
+        "summary": "AWS Quick Sight Dashboard authors can now edit analyses with natural language in AWS Quick, eliminating repetitive clicks through menus, sheets, and formulas. This expansion of Generate Analysis…",
+        "date": "2026年12月14日",
+        "date_iso": "2026-12-14",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Network Firewall adds logical operators for container attribute filters",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/",
+        "summary": "AWS Network Firewall now supports logical operators (OR and NOT) in container attribute-based inspection filters for Amazon Elastic Kubernetes Service (Amazon EKS) and Amazon Elastic Container…",
+        "date": "2026年12月14日",
+        "date_iso": "2026-12-14",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon S3 Express One Zone is now available in 6 additional AWS Regions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-express-one-zone-6-additional-regions/",
+        "summary": "The Amazon S3 Express One Zone storage class is now available in 6 additional AWS Regions: Asia Pacific (Osaka), Europe (Milan), Israel (Tel Aviv), Asia Pacific (Hyderabad), Asia Pacific (Melbourne),…",
+        "date": "2026年12月14日",
+        "date_iso": "2026-12-14",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Aurora DSQL now supports multi-Region clusters in three additional regions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-expands-to-three-regions/",
+        "summary": "Amazon Aurora DSQL &nbsp;now supports Multi-Region peering between Melbourne and Sydney. Aurora DSQL is a serverless, distributed relational database optimized for transactional workloads with an…",
+        "date": "2026年12月14日",
+        "date_iso": "2026-12-14",
+        "category": "database-tag",
+        "cat_label": "データベース",
         "tag": "AWS"
       },
       {
@@ -303,117 +403,17 @@
         "category": "security-tag",
         "cat_label": "セキュリティ",
         "tag": "AWS"
-      },
-      {
-        "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
-        "summary": "Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain…",
-        "date": "2026年12月11日",
-        "date_iso": "2026-12-11",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Quick is now available in the South America (São Paulo) Region",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
-        "summary": "You can now use AWS Quick in the South America (São Paulo) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask…",
-        "date": "2026年12月11日",
-        "date_iso": "2026-12-11",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
-        "summary": "You can now use AWS Quick in the Asia Pacific (Mumbai) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask…",
-        "date": "2026年12月11日",
-        "date_iso": "2026-12-11",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Quick is now available in the Europe (Paris) Region",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
-        "summary": "You can now use AWS Quick in the Europe (Paris) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions…",
-        "date": "2026年12月11日",
-        "date_iso": "2026-12-11",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Advanced Rust Driver Wrapper is generally available",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
-        "summary": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database…",
-        "date": "2026年12月11日",
-        "date_iso": "2026-12-11",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
-        "summary": "Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every…",
-        "date": "2026年12月11日",
-        "date_iso": "2026-12-11",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Location Service increases default quotas for Routes, Places, and Maps APIs",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-location-service-api-default-quota-increase/",
-        "summary": "Amazon Location Service now has higher default service quotas for nine Routes, Places, and Maps APIs, with default request rates up to 20 times higher than before. These are the APIs for which…",
-        "date": "2026年12月11日",
-        "date_iso": "2026-12-11",
-        "category": "network-tag",
-        "cat_label": "ネットワーク",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
-        "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace,…",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
-        "summary": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs…",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
-        "summary": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered…",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
       }
     ],
     "gcp": [
       {
         "title": "December 14, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_14_2026",
-        "summary": "Bigtable Feature You can view query plan graphs and runtime statistics for your GoogleSQL for Bigtable queries in the Bigtable Studio query editor. Query plans help you analyze how Bigtable processes…",
+        "summary": "API Gateway Feature Post-quantum key exchange for connections to backends API Gateway is rolling out hybrid post-quantum key exchange ( X25519MLKEM768 ) on TLS 1.3 connections from gateways to…",
         "date": "2026年12月14日",
         "date_iso": "2026-12-14",
-        "category": "database-tag",
-        "cat_label": "データベース",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
         "tag": "GCP"
       },
       {
@@ -609,6 +609,16 @@
     ],
     "oci": [
       {
+        "title": "Oracle Cloud Universal Credits now available for eligible Cloud services",
+        "link": "https://docs.oracle.com/iaas/releasenotes/billing/oracle-cloud-universal-credits-for-eligible-oracle-cloud-services.htm",
+        "summary": "",
+        "date": "2026年12月14日",
+        "date_iso": "2026-12-14",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "OCI"
+      },
+      {
         "title": "Use wildcard domains for sandbox networking",
         "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/sandbox-networking-wildcards.htm",
         "summary": "",
@@ -626,26 +636,6 @@
         "date_iso": "2026-12-11",
         "category": "ai-tag",
         "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
-      {
-        "title": "Persistent file storage supports all hosted deployment replicas",
-        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/persistent-file-storage-all-replicas.htm",
-        "summary": "",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "storage-tag",
-        "cat_label": "ストレージ",
-        "tag": "OCI"
-      },
-      {
-        "title": "OCI Responses API supports four new imported models",
-        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/responses-api-for-imported-models-december-10-2026.htm",
-        "summary": "",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
         "tag": "OCI"
       },
       {
@@ -671,6 +661,26 @@
       {
         "title": "Attestations in Oracle Data Safe",
         "link": "https://docs.oracle.com/iaas/releasenotes/data-safe/attestations.htm",
+        "summary": "",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "OCI"
+      },
+      {
+        "title": "Persistent file storage supports all hosted deployment replicas",
+        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/persistent-file-storage-all-replicas.htm",
+        "summary": "",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "storage-tag",
+        "cat_label": "ストレージ",
+        "tag": "OCI"
+      },
+      {
+        "title": "OCI Responses API supports four new imported models",
+        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/responses-api-for-imported-models-december-10-2026.htm",
         "summary": "",
         "date": "2026年12月10日",
         "date_iso": "2026-12-10",
@@ -796,16 +806,6 @@
         "date_iso": "2026-12-08",
         "category": "security-tag",
         "cat_label": "セキュリティ",
-        "tag": "OCI"
-      },
-      {
-        "title": "Watermarking for OCI Generative AI models",
-        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/watermarking.htm",
-        "summary": "",
-        "date": "2026年12月2日",
-        "date_iso": "2026-12-02",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
         "tag": "OCI"
       }
     ]
