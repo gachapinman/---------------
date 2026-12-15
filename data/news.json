@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月15日 16:05 JST",
+  "updated": "2026年12月16日 04:32 JST",
   "clouds": {
     "azure": [
       {
@@ -205,6 +205,26 @@
     ],
     "aws": [
       {
+        "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
+        "summary": "AWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules, so you can assign Bedrock costs by model, model provider, inference type, and feature. These are the same…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Service Availability Updates",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+        "summary": "We're announcing availability changes to the following AWS services and features. Services and features entering Sunset The following services and features are entering sunset, and we are announcing…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
         "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
         "summary": "Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source…",
@@ -212,6 +232,16 @@
         "date_iso": "2026-12-15",
         "category": "ai-tag",
         "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Billing and Cost Management now delivers your cost and usage data sooner",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/14/cost-data-delivery-preference/",
+        "summary": "AWS Billing and Cost Management now offers Prioritize timeliness, a new option on the Cost Management Preferences page that delivers your cost and usage data sooner. When you select Prioritize…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
@@ -335,6 +365,16 @@
         "tag": "AWS"
       },
       {
+        "title": "AWS Quick adds BI migration skill for Tableau and Power BI dashboards",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-bi-migration-skill/",
+        "summary": "AWS Quick now includes BI migration, a built-in skill that rebuilds your Tableau and Power BI dashboards as analyses using datasets you already have in Quick. This helps reduce the manual work of…",
+        "date": "2026年12月14日",
+        "date_iso": "2026-12-14",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "AWS"
+      },
+      {
         "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
         "summary": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2…",
@@ -363,49 +403,19 @@
         "category": "database-tag",
         "cat_label": "データベース",
         "tag": "AWS"
-      },
-      {
-        "title": "Amazon S3 Vectors now supports server access logging",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
-        "summary": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including…",
-        "date": "2026年12月11日",
-        "date_iso": "2026-12-11",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
-        "summary": "AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability…",
-        "date": "2026年12月11日",
-        "date_iso": "2026-12-11",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
-        "summary": "AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises…",
-        "date": "2026年12月11日",
-        "date_iso": "2026-12-11",
-        "category": "network-tag",
-        "cat_label": "ネットワーク",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
-        "summary": "Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer for 120 days, once per account.…",
-        "date": "2026年12月11日",
-        "date_iso": "2026-12-11",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "AWS"
       }
     ],
     "gcp": [
+      {
+        "title": "December 15, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_15_2026",
+        "summary": "Apigee API hub Feature Semantic cache and Model Armor metrics on the AI performance dashboard Added semantic cache and Model Armor metrics to the AI performance dashboard in Insights: Cache hit rate…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "GCP"
+      },
       {
         "title": "December 14, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_14_2026",
@@ -419,11 +429,21 @@
       {
         "title": "December 13, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_13_2026",
-        "summary": "Google SecOps Feature Self-service migration of custom SOAR API calls to the Chronicle API Google SecOps now provides enhanced capabilities to perform self-service migration of custom API calls in…",
+        "summary": "Agent Platform Workbench Change 20261213-2230-rc0 Release Change 20261213-2230-rc0 Release Change Installed latest packages from upstream dependencies. Change Installed latest packages from upstream…",
         "date": "2026年12月13日",
         "date_iso": "2026-12-13",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
+        "tag": "GCP"
+      },
+      {
+        "title": "December 12, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_12_2026",
+        "summary": "Security Command Center Change Security Command Center enforces an update throttle limit of 1 update every 15 seconds per finding ID to maintain system stability. Requests from finding producers that…",
+        "date": "2026年12月12日",
+        "date_iso": "2026-12-12",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
         "tag": "GCP"
       },
       {
@@ -585,26 +605,6 @@
         "category": "compute-tag",
         "cat_label": "コンピューティング",
         "tag": "GCP"
-      },
-      {
-        "title": "November 23, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_23_2026",
-        "summary": "Apigee Edge for Public Cloud Announcement Released Edge Microgateway 3.3.13. Component Version microgateway 3.3.13 plugins 3.3.9 edgeauth 3.2.2 To upgrade, install edgemicro@3.3.13 from npm or pull…",
-        "date": "2026年11月23日",
-        "date_iso": "2026-11-23",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "GCP"
-      },
-      {
-        "title": "November 21, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_21_2026",
-        "summary": "App Engine flexible environment PHP Security The following runtime language contains important security updates: PHP 8.2 and later : 8.2.36 , 8.3.37 , 8.4.28 , 8.5.13 Take immediate action by…",
-        "date": "2026年11月21日",
-        "date_iso": "2026-11-21",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "GCP"
       }
     ],
     "oci": [
@@ -614,6 +614,16 @@
         "summary": "",
         "date": "2026年12月14日",
         "date_iso": "2026-12-14",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "OCI"
+      },
+      {
+        "title": "New features in GoldenGate now available",
+        "link": "https://docs.oracle.com/iaas/releasenotes/goldengate/aicat.htm",
+        "summary": "",
+        "date": "2026年12月11日",
+        "date_iso": "2026-12-11",
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "OCI"
@@ -796,16 +806,6 @@
         "date_iso": "2026-12-08",
         "category": "database-tag",
         "cat_label": "データベース",
-        "tag": "OCI"
-      },
-      {
-        "title": "IoT Platform cost guidance and security updates",
-        "link": "https://docs.oracle.com/iaas/releasenotes/internet-of-things/update-12082026.htm",
-        "summary": "",
-        "date": "2026年12月8日",
-        "date_iso": "2026-12-08",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
         "tag": "OCI"
       }
     ]
