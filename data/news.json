@@ -1,7 +1,17 @@
 {
-  "updated": "2026年12月16日 04:32 JST",
+  "updated": "2026年12月16日 08:43 JST",
   "clouds": {
     "azure": [
+      {
+        "title": "Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
+        "link": "https://azure.microsoft.com/updates?id=583252",
+        "summary": "Use the *replication_lag_seconds* metric in Azure Monitor to determine the length of time a secondary lags behind the primary database.Learn more.",
+        "date": "2026年12月16日",
+        "date_iso": "2026-12-16",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AZURE"
+      },
       {
         "title": "Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
         "link": "https://azure.microsoft.com/updates?id=580100",
@@ -191,23 +201,113 @@
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "AZURE"
-      },
-      {
-        "title": "Public Preview: Govern MCP tools with your own gateway in Microsoft Foundry Agent Service",
-        "link": "https://azure.microsoft.com/updates?id=581498",
-        "summary": "In public preview, Microsoft Foundry Agent Service lets you route MCP tool traffic through existing AI Gateway or Azure API Management endpoints that your organization manages. Configure the MCP…",
-        "date": "2026年11月25日",
-        "date_iso": "2026-11-25",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AZURE"
       }
     ],
     "aws": [
       {
+        "title": "AWS Private CA now supports synchronous issuance and higher request rates",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
+        "summary": "AWS Private Certificate Authority (AWS Private CA) now supports synchronous certificate issuance and higher request rates for issuing certificates. Applications, workloads, and devices can get…",
+        "date": "2026年12月16日",
+        "date_iso": "2026-12-16",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/",
+        "summary": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances, enabling you to build integrations between Connect Customer and your existing human resources (HR) systems.…",
+        "date": "2026年12月16日",
+        "date_iso": "2026-12-16",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Connect Customer now provides an event stream for agent time-off events",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/",
+        "summary": "Amazon Connect Customer now provides an event stream for agent time-off events, enabling you to keep your human resource (HR) systems in sync with time-off request activity in Connect Customer.…",
+        "date": "2026年12月16日",
+        "date_iso": "2026-12-16",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
+        "summary": "Amazon Connect Customer now supports automated performance evaluations of human and AI agents in the Africa (Cape Town) and Asia Pacific (Seoul) Regions. Managers can describe evaluation criteria in…",
+        "date": "2026年12月16日",
+        "date_iso": "2026-12-16",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Direct Connect announces new location near Santiago, Chile",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/",
+        "summary": "Today, AWS announced a new AWS Direct Connect location at the Scala Data Centers Huechuraba campus near Santiago, Chile. This is the second Direct Connect location in Chile. From this location, you…",
+        "date": "2026年12月16日",
+        "date_iso": "2026-12-16",
+        "category": "network-tag",
+        "cat_label": "ネットワーク",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Deadline Cloud now supports multi-region fleets",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/",
+        "summary": "AWS Deadline Cloud now supports multi-region Service-Managed Fleets, allowing one fleet to run workers across multiple AWS Regions. Deadline Cloud is a fully managed service that helps teams run…",
+        "date": "2026年12月16日",
+        "date_iso": "2026-12-16",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
         "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
         "summary": "AWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules, so you can assign Bedrock costs by model, model provider, inference type, and feature. These are the same…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
+        "summary": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon SES Mail Manager now logs SMTP relay rejections",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
+        "summary": "Amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay action, and include details about the resources…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
+        "summary": "Amazon FSx for Lustre now provides four additional Amazon CloudWatch metrics for automatic export and import on data repository associations (DRAs). With these metrics, you gain visibility into how…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
+        "summary": "Amazon Bedrock now offers Claude Haiku 5.5 through India geographic cross-Region inference in the Asia Pacific (Mumbai) and Asia Pacific (Hyderabad) Regions. With India geographic cross-Region…",
         "date": "2026年12月15日",
         "date_iso": "2026-12-15",
         "category": "ai-tag",
@@ -225,6 +325,16 @@
         "tag": "AWS"
       },
       {
+        "title": "Amazon OpenSearch Service multi-region failover expands to the AWS GovCloud (US) Regions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/opensearch-multi-region-failover-us/",
+        "summary": "Amazon OpenSearch Service multi-region failover is now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), enabling disaster recovery between those two Regions. Commercial deployments use…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
         "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
         "summary": "Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source…",
@@ -232,6 +342,16 @@
         "date_iso": "2026-12-15",
         "category": "ai-tag",
         "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon EKS now publishes cluster lifecycle events to Amazon EventBridge",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-eks-event-notifications-eventbridge/",
+        "summary": "Amazon Elastic Kubernetes Service (Amazon EKS) now publishes events to Amazon EventBridge when you create, update, or delete a cluster, and when Amazon EKS updates your cluster’s platform version or…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "container-tag",
+        "cat_label": "コンテナ",
         "tag": "AWS"
       },
       {
@@ -282,126 +402,6 @@
         "date_iso": "2026-12-15",
         "category": "ai-tag",
         "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS CodeBuild now supports Lambda MicroVM compute",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
-        "summary": "AWS CodeBuild is a fully managed continuous integration service that compiles source code, runs tests, and produces software packages that are ready to deploy. AWS CodeBuild customers can now use…",
-        "date": "2026年12月15日",
-        "date_iso": "2026-12-15",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the…",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions",
-        "summary": "You can now create provisioned Amazon Managed Streaming for Apache Kafka (Amazon MSK) clusters with Express brokers in the AWS European Sovereign Cloud (Germany) region, on both M7g and AWS…",
-        "date": "2026年12月15日",
-        "date_iso": "2026-12-15",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
-        "summary": "Starting today, the AWS assistant provides guidance based on public AWS knowledge to all AWS Management Console users, without requiring them to set up AWS Identity and Access Management (IAM)…",
-        "date": "2026年12月14日",
-        "date_iso": "2026-12-14",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
-        "summary": "Amazon Bedrock now adds in-region inference support for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK (London) Region. Customers in regulated industries, including financial services, healthcare,…",
-        "date": "2026年12月14日",
-        "date_iso": "2026-12-14",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Quick expands Generate Analysis to edit existing analyses with natural language",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-edit-analysis/",
-        "summary": "AWS Quick Sight Dashboard authors can now edit analyses with natural language in AWS Quick, eliminating repetitive clicks through menus, sheets, and formulas. This expansion of Generate Analysis…",
-        "date": "2026年12月14日",
-        "date_iso": "2026-12-14",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Network Firewall adds logical operators for container attribute filters",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/",
-        "summary": "AWS Network Firewall now supports logical operators (OR and NOT) in container attribute-based inspection filters for Amazon Elastic Kubernetes Service (Amazon EKS) and Amazon Elastic Container…",
-        "date": "2026年12月14日",
-        "date_iso": "2026-12-14",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon S3 Express One Zone is now available in 6 additional AWS Regions",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-express-one-zone-6-additional-regions/",
-        "summary": "The Amazon S3 Express One Zone storage class is now available in 6 additional AWS Regions: Asia Pacific (Osaka), Europe (Milan), Israel (Tel Aviv), Asia Pacific (Hyderabad), Asia Pacific (Melbourne),…",
-        "date": "2026年12月14日",
-        "date_iso": "2026-12-14",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Aurora DSQL now supports multi-Region clusters in three additional regions",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-expands-to-three-regions/",
-        "summary": "Amazon Aurora DSQL &nbsp;now supports Multi-Region peering between Melbourne and Sydney. Aurora DSQL is a serverless, distributed relational database optimized for transactional workloads with an…",
-        "date": "2026年12月14日",
-        "date_iso": "2026-12-14",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Quick adds BI migration skill for Tableau and Power BI dashboards",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-bi-migration-skill/",
-        "summary": "AWS Quick now includes BI migration, a built-in skill that rebuilds your Tableau and Power BI dashboards as analyses using datasets you already have in Quick. This helps reduce the manual work of…",
-        "date": "2026年12月14日",
-        "date_iso": "2026-12-14",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "AWS"
-      },
-      {
-        "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
-        "summary": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2…",
-        "date": "2026年12月12日",
-        "date_iso": "2026-12-12",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
-        "summary": "Amazon Aurora DSQL now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as code, in the same stack as your…",
-        "date": "2026年12月12日",
-        "date_iso": "2026-12-12",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
-        "summary": "Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes . Cross-Region automated backups provide an…",
-        "date": "2026年12月12日",
-        "date_iso": "2026-12-12",
-        "category": "database-tag",
-        "cat_label": "データベース",
         "tag": "AWS"
       }
     ],
@@ -589,7 +589,7 @@
       {
         "title": "November 25, 2026",
         "link": "https://docs.cloud.google.com/release-notes#November_25_2026",
-        "summary": "BigQuery Feature You can use cross-cloud connections to query data in AWS, Azure, and Salesforce Data 360 from all BigQuery regions with more feature availability than standard connections that use…",
+        "summary": "Compute Engine Feature Generally available : When you create an on-demand reservation by using the Google Cloud console, you can purchase and attach a hardware resource-based commitment that matches…",
         "date": "2026年11月25日",
         "date_iso": "2026-11-25",
         "category": "ai-tag",
@@ -608,6 +608,16 @@
       }
     ],
     "oci": [
+      {
+        "title": "HeatWave: Monitoring and Alarms Enhanced",
+        "link": "https://docs.oracle.com/iaas/releasenotes/mysql-database/heatwave-monitoring-and-performance.htm",
+        "summary": "",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "OCI"
+      },
       {
         "title": "Oracle Cloud Universal Credits now available for eligible Cloud services",
         "link": "https://docs.oracle.com/iaas/releasenotes/billing/oracle-cloud-universal-credits-for-eligible-oracle-cloud-services.htm",
@@ -759,16 +769,6 @@
         "tag": "OCI"
       },
       {
-        "title": "Console AI Availability in 32 Additional Regions",
-        "link": "https://docs.oracle.com/iaas/releasenotes/console/consoleai-availability-dec-2026.htm",
-        "summary": "",
-        "date": "2026年12月9日",
-        "date_iso": "2026-12-09",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
-      {
         "title": "HeatWave: New Shape, MySQL.512",
         "link": "https://docs.oracle.com/iaas/releasenotes/mysql-database/heatwave-mysql512-new-shape.htm",
         "summary": "",
@@ -776,6 +776,16 @@
         "date_iso": "2026-12-09",
         "category": "database-tag",
         "cat_label": "データベース",
+        "tag": "OCI"
+      },
+      {
+        "title": "Console AI Availability in 32 Additional Regions",
+        "link": "https://docs.oracle.com/iaas/releasenotes/console/consoleai-availability-dec-2026.htm",
+        "summary": "",
+        "date": "2026年12月9日",
+        "date_iso": "2026-12-09",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
         "tag": "OCI"
       },
       {
@@ -796,16 +806,6 @@
         "date_iso": "2026-12-08",
         "category": "ai-tag",
         "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
-      {
-        "title": "New Autonomous Recovery Service database backup dashboard",
-        "link": "https://docs.oracle.com/iaas/releasenotes/recovery-service/analytics-dashboard.htm",
-        "summary": "",
-        "date": "2026年12月8日",
-        "date_iso": "2026-12-08",
-        "category": "database-tag",
-        "cat_label": "データベース",
         "tag": "OCI"
       }
     ]
