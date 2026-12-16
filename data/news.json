@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月16日 08:43 JST",
+  "updated": "2026年12月16日 13:32 JST",
   "clouds": {
     "azure": [
       {
@@ -205,6 +205,16 @@
     ],
     "aws": [
       {
+        "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
+        "summary": "AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to…",
+        "date": "2026年12月16日",
+        "date_iso": "2026-12-16",
+        "category": "storage-tag",
+        "cat_label": "ストレージ",
+        "tag": "AWS"
+      },
+      {
         "title": "AWS Private CA now supports synchronous issuance and higher request rates",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
         "summary": "AWS Private Certificate Authority (AWS Private CA) now supports synchronous certificate issuance and higher request rates for issuing certificates. Applications, workloads, and devices can get…",
@@ -335,6 +345,26 @@
         "tag": "AWS"
       },
       {
+        "title": "Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/",
+        "summary": "Amazon VPC Flow Logs now makes it easier to operate and troubleshoot AWS Transit Gateway networks. To give you visibility into Transit Gateway's newest capabilities: 1:1 NAT , policy-based routing ,…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "network-tag",
+        "cat_label": "ネットワーク",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon RDS is now available in AWS Local Zones in Istanbul and Hanoi",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-local-zones-istanbul-hanoi/",
+        "summary": "Amazon Relational Database Service (Amazon RDS) is now available in AWS Local Zones in Istanbul and Hanoi. Amazon RDS in AWS Local Zones helps you run managed databases close to your end users and…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
         "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
         "summary": "Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source…",
@@ -372,36 +402,6 @@
         "date_iso": "2026-12-15",
         "category": "security-tag",
         "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
-        "summary": "AWS Transit Gateway now supports Policy-Based Routing (PBR), giving network administrators granular control over how traffic is forwarded across their AWS network. With PBR, forwarding decisions can…",
-        "date": "2026年12月15日",
-        "date_iso": "2026-12-15",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Network Firewall now detects Agentic Offensive Frameworks",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
-        "summary": "AWS Network Firewall active threat defense managed rule groups now include indicators of compromise (IoCs) for numerous Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike,…",
-        "date": "2026年12月15日",
-        "date_iso": "2026-12-15",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
-        "summary": "Amazon DynamoDB now supports converting an existing single-Region table that contains data into a global table with multi-Region strong consistency (MRSC). DynamoDB copies the existing data to the…",
-        "date": "2026年12月15日",
-        "date_iso": "2026-12-15",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
         "tag": "AWS"
       }
     ],
@@ -589,7 +589,7 @@
       {
         "title": "November 25, 2026",
         "link": "https://docs.cloud.google.com/release-notes#November_25_2026",
-        "summary": "Compute Engine Feature Generally available : When you create an on-demand reservation by using the Google Cloud console, you can purchase and attach a hardware resource-based commitment that matches…",
+        "summary": "BigQuery Feature You can use cross-cloud connections to query data in AWS, Azure, and Salesforce Data 360 from all BigQuery regions with more feature availability than standard connections that use…",
         "date": "2026年11月25日",
         "date_iso": "2026-11-25",
         "category": "ai-tag",
