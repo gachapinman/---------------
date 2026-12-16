@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月16日 20:45 JST",
+  "updated": "2026年12月16日 23:46 JST",
   "clouds": {
     "azure": [
       {
@@ -295,16 +295,6 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
-        "summary": "Amazon Bedrock now offers Claude Haiku 5.5 through India geographic cross-Region inference in the Asia Pacific (Mumbai) and Asia Pacific (Hyderabad) Regions. With India geographic cross-Region…",
-        "date": "2026年12月15日",
-        "date_iso": "2026-12-15",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
         "title": "Amazon SES Mail Manager now logs SMTP relay rejections",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
         "summary": "Amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay action, and include details about the resources…",
@@ -318,6 +308,16 @@
         "title": "Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
         "summary": "Amazon FSx for Lustre now provides four additional Amazon CloudWatch metrics for automatic export and import on data repository associations (DRAs). With these metrics, you gain visibility into how…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
+        "summary": "Amazon Bedrock now offers Claude Haiku 5.5 through India geographic cross-Region inference in the Asia Pacific (Mumbai) and Asia Pacific (Hyderabad) Regions. With India geographic cross-Region…",
         "date": "2026年12月15日",
         "date_iso": "2026-12-15",
         "category": "ai-tag",
