@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月16日 13:32 JST",
+  "updated": "2026年12月16日 20:45 JST",
   "clouds": {
     "azure": [
       {
@@ -295,6 +295,16 @@
         "tag": "AWS"
       },
       {
+        "title": "Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
+        "summary": "Amazon Bedrock now offers Claude Haiku 5.5 through India geographic cross-Region inference in the Asia Pacific (Mumbai) and Asia Pacific (Hyderabad) Regions. With India geographic cross-Region…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
         "title": "Amazon SES Mail Manager now logs SMTP relay rejections",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
         "summary": "Amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay action, and include details about the resources…",
@@ -315,29 +325,9 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
-        "summary": "Amazon Bedrock now offers Claude Haiku 5.5 through India geographic cross-Region inference in the Asia Pacific (Mumbai) and Asia Pacific (Hyderabad) Regions. With India geographic cross-Region…",
-        "date": "2026年12月15日",
-        "date_iso": "2026-12-15",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
         "title": "AWS Service Availability Updates",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
         "summary": "We're announcing availability changes to the following AWS services and features. Services and features entering Sunset The following services and features are entering sunset, and we are announcing…",
-        "date": "2026年12月15日",
-        "date_iso": "2026-12-15",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon OpenSearch Service multi-region failover expands to the AWS GovCloud (US) Regions",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/opensearch-multi-region-failover-us/",
-        "summary": "Amazon OpenSearch Service multi-region failover is now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), enabling disaster recovery between those two Regions. Commercial deployments use…",
         "date": "2026年12月15日",
         "date_iso": "2026-12-15",
         "category": "ai-tag",
@@ -352,6 +342,16 @@
         "date_iso": "2026-12-15",
         "category": "network-tag",
         "cat_label": "ネットワーク",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon OpenSearch Service multi-region failover expands to the AWS GovCloud (US) Regions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/opensearch-multi-region-failover-us/",
+        "summary": "Amazon OpenSearch Service multi-region failover is now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), enabling disaster recovery between those two Regions. Commercial deployments use…",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
         "tag": "AWS"
       },
       {
@@ -619,6 +619,16 @@
         "tag": "OCI"
       },
       {
+        "title": "Capacity management updates in OCI Control Center",
+        "link": "https://docs.oracle.com/iaas/releasenotes/control-center/capacity-management-updates.htm",
+        "summary": "",
+        "date": "2026年12月15日",
+        "date_iso": "2026-12-15",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "OCI"
+      },
+      {
         "title": "Oracle Cloud Universal Credits now available for eligible Cloud services",
         "link": "https://docs.oracle.com/iaas/releasenotes/billing/oracle-cloud-universal-credits-for-eligible-oracle-cloud-services.htm",
         "summary": "",
@@ -769,16 +779,6 @@
         "tag": "OCI"
       },
       {
-        "title": "HeatWave: New Shape, MySQL.512",
-        "link": "https://docs.oracle.com/iaas/releasenotes/mysql-database/heatwave-mysql512-new-shape.htm",
-        "summary": "",
-        "date": "2026年12月9日",
-        "date_iso": "2026-12-09",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "OCI"
-      },
-      {
         "title": "Console AI Availability in 32 Additional Regions",
         "link": "https://docs.oracle.com/iaas/releasenotes/console/consoleai-availability-dec-2026.htm",
         "summary": "",
@@ -789,8 +789,8 @@
         "tag": "OCI"
       },
       {
-        "title": "Autoscaling for OCI Database with PostgreSQL",
-        "link": "https://docs.oracle.com/iaas/releasenotes/postgresql/autoscaling.htm",
+        "title": "HeatWave: New Shape, MySQL.512",
+        "link": "https://docs.oracle.com/iaas/releasenotes/mysql-database/heatwave-mysql512-new-shape.htm",
         "summary": "",
         "date": "2026年12月9日",
         "date_iso": "2026-12-09",
@@ -799,13 +799,13 @@
         "tag": "OCI"
       },
       {
-        "title": "Add Topic Management to OCI Generative AI Guardrails",
-        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/topic-management.htm",
+        "title": "Autoscaling for OCI Database with PostgreSQL",
+        "link": "https://docs.oracle.com/iaas/releasenotes/postgresql/autoscaling.htm",
         "summary": "",
-        "date": "2026年12月8日",
-        "date_iso": "2026-12-08",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
+        "date": "2026年12月9日",
+        "date_iso": "2026-12-09",
+        "category": "database-tag",
+        "cat_label": "データベース",
         "tag": "OCI"
       }
     ]
