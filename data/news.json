@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月16日 23:46 JST",
+  "updated": "2026年12月17日 04:39 JST",
   "clouds": {
     "azure": [
       {
@@ -205,6 +205,46 @@
     ],
     "aws": [
       {
+        "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
+        "summary": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (Stockholm) Region.&nbsp;M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin)…",
+        "date": "2026年12月17日",
+        "date_iso": "2026-12-17",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+        "summary": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in…",
+        "date": "2026年12月17日",
+        "date_iso": "2026-12-17",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Security Hub now includes core capabilities at no additional charge",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+        "summary": "AWS Security Hub now offers a core set of capabilities at no additional charge. You no longer need the Security Hub Essentials plan to use Security Hub. Enable Security Hub to view, triage and…",
+        "date": "2026年12月16日",
+        "date_iso": "2026-12-16",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
+        "summary": "DynamoDB caching with Amazon ElastiCache Serverless for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. DynamoDB caching is a serverless alternative to Amazon DynamoDB…",
+        "date": "2026年12月16日",
+        "date_iso": "2026-12-16",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
         "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
         "summary": "AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to…",
@@ -242,6 +282,16 @@
         "date_iso": "2026-12-16",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
+        "summary": "AWS Quick now supports trusted identity propagation for IAM-federated users. When users query data through the Amazon Redshift and Amazon Athena connectors, or retrieve content from Amazon Bedrock…",
+        "date": "2026年12月16日",
+        "date_iso": "2026-12-16",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
         "tag": "AWS"
       },
       {
@@ -295,9 +345,9 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon SES Mail Manager now logs SMTP relay rejections",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
-        "summary": "Amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay action, and include details about the resources…",
+        "title": "Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
+        "summary": "Amazon FSx for Lustre now provides four additional Amazon CloudWatch metrics for automatic export and import on data repository associations (DRAs). With these metrics, you gain visibility into how…",
         "date": "2026年12月15日",
         "date_iso": "2026-12-15",
         "category": "ai-tag",
@@ -305,9 +355,9 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
-        "summary": "Amazon FSx for Lustre now provides four additional Amazon CloudWatch metrics for automatic export and import on data repository associations (DRAs). With these metrics, you gain visibility into how…",
+        "title": "Amazon SES Mail Manager now logs SMTP relay rejections",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
+        "summary": "Amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay action, and include details about the resources…",
         "date": "2026年12月15日",
         "date_iso": "2026-12-15",
         "category": "ai-tag",
@@ -335,16 +385,6 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/",
-        "summary": "Amazon VPC Flow Logs now makes it easier to operate and troubleshoot AWS Transit Gateway networks. To give you visibility into Transit Gateway's newest capabilities: 1:1 NAT , policy-based routing ,…",
-        "date": "2026年12月15日",
-        "date_iso": "2026-12-15",
-        "category": "network-tag",
-        "cat_label": "ネットワーク",
-        "tag": "AWS"
-      },
-      {
         "title": "Amazon OpenSearch Service multi-region failover expands to the AWS GovCloud (US) Regions",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/opensearch-multi-region-failover-us/",
         "summary": "Amazon OpenSearch Service multi-region failover is now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), enabling disaster recovery between those two Regions. Commercial deployments use…",
@@ -355,57 +395,27 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon RDS is now available in AWS Local Zones in Istanbul and Hanoi",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-local-zones-istanbul-hanoi/",
-        "summary": "Amazon Relational Database Service (Amazon RDS) is now available in AWS Local Zones in Istanbul and Hanoi. Amazon RDS in AWS Local Zones helps you run managed databases close to your end users and…",
+        "title": "Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/",
+        "summary": "Amazon VPC Flow Logs now makes it easier to operate and troubleshoot AWS Transit Gateway networks. To give you visibility into Transit Gateway's newest capabilities: 1:1 NAT , policy-based routing ,…",
         "date": "2026年12月15日",
         "date_iso": "2026-12-15",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
-        "summary": "Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source…",
-        "date": "2026年12月15日",
-        "date_iso": "2026-12-15",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon EKS now publishes cluster lifecycle events to Amazon EventBridge",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-eks-event-notifications-eventbridge/",
-        "summary": "Amazon Elastic Kubernetes Service (Amazon EKS) now publishes events to Amazon EventBridge when you create, update, or delete a cluster, and when Amazon EKS updates your cluster’s platform version or…",
-        "date": "2026年12月15日",
-        "date_iso": "2026-12-15",
-        "category": "container-tag",
-        "cat_label": "コンテナ",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Billing and Cost Management now delivers your cost and usage data sooner",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/14/cost-data-delivery-preference/",
-        "summary": "AWS Billing and Cost Management now offers Prioritize timeliness, a new option on the Cost Management Preferences page that delivers your cost and usage data sooner. When you select Prioritize…",
-        "date": "2026年12月15日",
-        "date_iso": "2026-12-15",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
-        "summary": "Amazon Cognito now provides version 10 of the Amazon Cognito Identity SDK for JavaScript. With it, you can add sign-up, sign-in, and session management to browser, server, and edge applications with…",
-        "date": "2026年12月15日",
-        "date_iso": "2026-12-15",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
+        "category": "network-tag",
+        "cat_label": "ネットワーク",
         "tag": "AWS"
       }
     ],
     "gcp": [
+      {
+        "title": "December 16, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_16_2026",
+        "summary": "AlloyDB for PostgreSQL Feature Database server compatibility with PostgreSQL version 19 is available in Preview . You can create AlloyDB clusters with PostgreSQL 19 compatibility by using the Google…",
+        "date": "2026年12月16日",
+        "date_iso": "2026-12-16",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "GCP"
+      },
       {
         "title": "December 15, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_15_2026",
@@ -594,16 +604,6 @@
         "date_iso": "2026-11-25",
         "category": "ai-tag",
         "cat_label": "AI / ML",
-        "tag": "GCP"
-      },
-      {
-        "title": "November 24, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_24_2026",
-        "summary": "Apigee hybrid Announcement v1.15.11 On November 24, 2026, we released an updated version of the Apigee hybrid software, v1.15.11. For information about upgrading, see Upgrading Apigee hybrid to…",
-        "date": "2026年11月24日",
-        "date_iso": "2026-11-24",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
         "tag": "GCP"
       }
     ],
