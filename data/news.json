@@ -1,7 +1,37 @@
 {
-  "updated": "2026年12月18日 01:05 JST",
+  "updated": "2026年12月18日 14:26 JST",
   "clouds": {
     "azure": [
+      {
+        "title": "Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
+        "link": "https://azure.microsoft.com/updates?id=583641",
+        "summary": "Announcing the GA of 'Service Tags as inbound rules' support for third-party (3P) customers in Azure network security perimeter. Service Tags support for Third-Party (3P) resources in Azure network…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AZURE"
+      },
+      {
+        "title": "Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
+        "link": "https://azure.microsoft.com/updates?id=583435",
+        "summary": "A new agent skill for GitHub Copilot, Claude Code, Codex, and Cursor migrates .NET applications from System.Data.SqlClient to Microsoft.Data.SqlClient, or upgrades older Microsoft.Data.SqlClient…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AZURE"
+      },
+      {
+        "title": "Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters",
+        "link": "https://azure.microsoft.com/updates?id=571509",
+        "summary": "CDC is now available in public preview for elastic clusters in Azure Database for PostgreSQL. You can capture and stream inserts, updates, and deletes from distributed PostgreSQL tables, enabling…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AZURE"
+      },
       {
         "title": "Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
         "link": "https://azure.microsoft.com/updates?id=583252",
@@ -171,53 +201,143 @@
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "AZURE"
-      },
-      {
-        "title": "Retirement: Support for Java 8, 11 and 17 in Azure Functions ends on September 1, 2027",
-        "link": "https://azure.microsoft.com/updates?id=568586",
-        "summary": "Support for Java 8, 11 and 17 on Azure Functions is ending on September 1, 2027. Your apps that are hosted on Azure Functions will continue to run, but security updates will no longer be available,…",
-        "date": "2026年11月26日",
-        "date_iso": "2026-11-26",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AZURE"
-      },
-      {
-        "title": "Generally Available: Azure Site Recovery support for zonal disaster recovery for Ultra disks",
-        "link": "https://azure.microsoft.com/updates?id=582171",
-        "summary": "Azure Site Recovery now supports Zone-to-Zone Disaster Recovery (Zonal DR) for Azure Ultra disks. Customers can protect performance-intensive virtual machines across Availability Zones against zonal…",
-        "date": "2026年11月25日",
-        "date_iso": "2026-11-25",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AZURE"
-      },
-      {
-        "title": "Public Preview: Optimize agents from insights in Foundry Agent Service",
-        "link": "https://azure.microsoft.com/updates?id=581483",
-        "summary": "Optimization from insights is in public preview in Foundry Agent Service. In the Foundry portal, start from an eligible insight in a prompt-agent trace to generate and evaluate candidate changes to…",
-        "date": "2026年11月25日",
-        "date_iso": "2026-11-25",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AZURE"
       }
     ],
     "aws": [
       {
-        "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
-        "summary": "AWS Partners, Managed Service Providers (MSPs), and central IT teams can now use Cross Organization Delegation and Access (CODA), a new feature of AWS Identity and Access Management, to securely…",
-        "date": "2026年12月17日",
-        "date_iso": "2026-12-17",
+        "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+        "summary": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
+        "summary": "AWS CloudFormation now supports stack alias, a simple way to rename your stacks without touching the resources they manage. You can give any existing stack a new name in a single step and update that…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
+        "summary": "Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only for Outbound Campaigns and Customer First…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
+        "summary": "Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat interactions, so managers can review AI agent behaviors, diagnose issues, and improve customer experiences.…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
+        "summary": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
+        "summary": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon CloudWatch now supports AWS Config configuration items",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
+        "summary": "Amazon CloudWatch now supports ingestion of AWS Config configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and Amazon…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
+        "summary": "Amazon S3 server access logs delivered through Amazon CloudWatch Logs let you choose which logging fields to include. Leave out the fields you don't need to reduce the size of your logs and the cost…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "storage-tag",
+        "cat_label": "ストレージ",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/",
+        "summary": "Starting today, eligible customers paying by credit or debit card can view their Payment Threshold on the Payments page of the AWS Billing and Cost Management console. Your Payment Threshold is the…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
+        "summary": "Today, AWS announces the preview of database cluster groups for Amazon Aurora PostgreSQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
+        "summary": "AWS User Experience Customization (UXC) is now available in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. With UXC, account administrators can set a custom account color and control…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
+        "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g, C9gd, M9g, and M9gd instances are available in the AWS Asia Pacific (Mumbai) region. These instances are powered by AWS Graviton5…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
+        "summary": "Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
         "category": "security-tag",
         "cat_label": "セキュリティ",
         "tag": "AWS"
       },
       {
-        "title": "Amazon Aurora DSQL now supports savepoints",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
-        "summary": "Amazon Aurora DSQL now supports savepoints with the PostgreSQL SAVEPOINT, RELEASE SAVEPOINT, and ROLLBACK TO SAVEPOINT commands. You can undo part of a transaction, or recover from an error, without…",
+        "title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
+        "summary": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports Amazon CloudWatch Database Insights – Standard and Advanced modes. You can now monitor your RDS for Db2 instances in one view,…",
         "date": "2026年12月17日",
         "date_iso": "2026-12-17",
         "category": "database-tag",
@@ -225,29 +345,9 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per…",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
-        "summary": "Amazon FSx for OpenZFS is increasing the maximum number of volumes per file system by up to 16x, and user and group quotas per volume by up to 20x, allowing you to run even more workloads on your…",
-        "date": "2026年12月17日",
-        "date_iso": "2026-12-17",
-        "category": "storage-tag",
-        "cat_label": "ストレージ",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/",
-        "summary": "Today, Amazon WorkSpaces Applications announced WorkSpaces network optimization, which will help in improving streaming responsiveness and stability for users who are far from the AWS Region where…",
-        "date": "2026年12月17日",
-        "date_iso": "2026-12-17",
-        "category": "network-tag",
-        "cat_label": "ネットワーク",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
-        "summary": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (Stockholm) Region.&nbsp;M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin)…",
+        "title": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/",
+        "summary": "Today, we are announcing the general availability of 6 new languages and eleven new voices on the Amazon Polly Generative engine. Each new language comes with one voice: Slovak (Lubomír), Galician…",
         "date": "2026年12月17日",
         "date_iso": "2026-12-17",
         "category": "ai-tag",
@@ -255,157 +355,67 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
-        "summary": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in…",
+        "title": "Amazon Connect Customer now supports persisted flow attributes",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/",
+        "summary": "Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and…",
         "date": "2026年12月17日",
         "date_iso": "2026-12-17",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
-        "summary": "Starting today, Amazon Relational Database Service (Amazon RDS) for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4, the latest minor released by community MariaDB. We…",
-        "date": "2026年12月17日",
-        "date_iso": "2026-12-17",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon ElastiCache now supports Valkey 9.2",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
-        "summary": "Amazon ElastiCache now supports Valkey 9.2, bringing the latest community-driven innovations from the Valkey open source project. Customers use ElastiCache to cache in front of databases and AI…",
-        "date": "2026年12月17日",
-        "date_iso": "2026-12-17",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon RDS simplifies encryption changes and cross-account snapshot restores",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/",
-        "summary": "Amazon RDS now supports encrypting an unencrypted DB instance, or changing the AWS KMS key of an encrypted one, when you restore from a DB snapshot, restore to a point in time, or create a read…",
-        "date": "2026年12月17日",
-        "date_iso": "2026-12-17",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
-        "summary": "Amazon Elastic Container Service (Amazon ECS) Managed Instances now lets you configure the volume type, IOPS, and throughput of the Amazon Elastic Block Store (Amazon EBS) data volume attached to…",
-        "date": "2026年12月17日",
-        "date_iso": "2026-12-17",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Security Hub now includes core capabilities at no additional charge",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
-        "summary": "AWS Security Hub now offers a core set of capabilities at no additional charge. You no longer need the Security Hub Essentials plan to use Security Hub. Enable Security Hub to view, triage and…",
-        "date": "2026年12月16日",
-        "date_iso": "2026-12-16",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS IAM Identity Center now supports multiple external identity providers",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
-        "summary": "AWS IAM Identity Center now lets you connect up to three external identity providers (IdPs) to a single IAM Identity Center instance. You can connect SAML 2.0 IdPs, such as Okta, Microsoft Entra ID,…",
-        "date": "2026年12月16日",
-        "date_iso": "2026-12-16",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-logs-otlp-delivery/",
-        "summary": "Amazon CloudWatch Logs subscription filters can now deliver logs and traces directly to OpenTelemetry Protocol (OTLP) endpoints over HTTP. Subscription filters give you near real-time delivery of log…",
-        "date": "2026年12月16日",
-        "date_iso": "2026-12-16",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
-        "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
-        "summary": "DynamoDB caching with Amazon ElastiCache Serverless for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. DynamoDB caching is a serverless alternative to Amazon DynamoDB…",
-        "date": "2026年12月16日",
-        "date_iso": "2026-12-16",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
-        "summary": "AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to…",
-        "date": "2026年12月16日",
-        "date_iso": "2026-12-16",
-        "category": "storage-tag",
-        "cat_label": "ストレージ",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Private CA now supports synchronous issuance and higher request rates",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
-        "summary": "AWS Private Certificate Authority (AWS Private CA) now supports synchronous certificate issuance and higher request rates for issuing certificates. Applications, workloads, and devices can get…",
-        "date": "2026年12月16日",
-        "date_iso": "2026-12-16",
+        "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+        "summary": "AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM…",
+        "date": "2026年12月17日",
+        "date_iso": "2026-12-17",
         "category": "security-tag",
         "cat_label": "セキュリティ",
         "tag": "AWS"
       },
       {
-        "title": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/",
-        "summary": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances, enabling you to build integrations between Connect Customer and your existing human resources (HR) systems.…",
-        "date": "2026年12月16日",
-        "date_iso": "2026-12-16",
+        "title": "AWS Deadline Cloud now supports ComfyUI",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-deadline-cloud-now-supports-comfyui/",
+        "summary": "AWS Deadline Cloud now supports ComfyUI with a new submitter that lets you send ComfyUI workflows to Deadline Cloud as render jobs. Deadline Cloud is a fully managed service that helps teams run…",
+        "date": "2026年12月17日",
+        "date_iso": "2026-12-17",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
-        "title": "Amazon Connect Customer now provides an event stream for agent time-off events",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/",
-        "summary": "Amazon Connect Customer now provides an event stream for agent time-off events, enabling you to keep your human resource (HR) systems in sync with time-off request activity in Connect Customer.…",
-        "date": "2026年12月16日",
-        "date_iso": "2026-12-16",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
-        "summary": "AWS Quick now supports trusted identity propagation for IAM-federated users. When users query data through the Amazon Redshift and Amazon Athena connectors, or retrieve content from Amazon Bedrock…",
-        "date": "2026年12月16日",
-        "date_iso": "2026-12-16",
+        "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
+        "summary": "Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in…",
+        "date": "2026年12月17日",
+        "date_iso": "2026-12-17",
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "AWS"
       },
       {
-        "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
-        "summary": "Amazon Connect Customer now supports automated performance evaluations of human and AI agents in the Africa (Cape Town) and Asia Pacific (Seoul) Regions. Managers can describe evaluation criteria in…",
-        "date": "2026年12月16日",
-        "date_iso": "2026-12-16",
+        "title": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
+        "summary": "Amazon SageMaker AI Flexible Training Plans can now be associated with more than one SageMaker AI resource type. You can run SageMaker training jobs, SageMaker HyperPod clusters, SageMaker Inference…",
+        "date": "2026年12月17日",
+        "date_iso": "2026-12-17",
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "AWS"
       }
     ],
     "gcp": [
+      {
+        "title": "December 17, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_17_2026",
+        "summary": "Agent Assist Feature Agent Assist offers sentiment analysis version 4 in General Availability (GA). Sentiment analysis v4 uses Gemini 3.5 Flash Lite to provide multimodal audio and text sentiment…",
+        "date": "2026年12月17日",
+        "date_iso": "2026-12-17",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "GCP"
+      },
       {
         "title": "December 16, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_16_2026",
@@ -592,16 +602,6 @@
         "summary": "Gemini Other Bug fixes in VS Code Various bug fixes and minor product enhancements. Managed Service for Apache Airflow Feature Agentic upgrade check is available in Managed Airflow. Before upgrading…",
         "date": "2026年11月26日",
         "date_iso": "2026-11-26",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "GCP"
-      },
-      {
-        "title": "November 25, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_25_2026",
-        "summary": "BigQuery Feature You can use cross-cloud connections to query data in AWS, Azure, and Salesforce Data 360 from all BigQuery regions with more feature availability than standard connections that use…",
-        "date": "2026年11月25日",
-        "date_iso": "2026-11-25",
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "GCP"
