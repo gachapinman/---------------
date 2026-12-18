@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月18日 14:26 JST",
+  "updated": "2026年12月18日 18:58 JST",
   "clouds": {
     "azure": [
       {
@@ -245,16 +245,6 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
-        "summary": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the…",
-        "date": "2026年12月18日",
-        "date_iso": "2026-12-18",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
         "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
         "summary": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is…",
@@ -262,6 +252,16 @@
         "date_iso": "2026-12-18",
         "category": "ai-tag",
         "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
+        "summary": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
@@ -355,16 +355,6 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon Connect Customer now supports persisted flow attributes",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/",
-        "summary": "Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and…",
-        "date": "2026年12月17日",
-        "date_iso": "2026-12-17",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
         "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
         "summary": "AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM…",
@@ -372,6 +362,16 @@
         "date_iso": "2026-12-17",
         "category": "security-tag",
         "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Connect Customer now supports persisted flow attributes",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/",
+        "summary": "Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and…",
+        "date": "2026年12月17日",
+        "date_iso": "2026-12-17",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
@@ -385,9 +385,9 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
-        "summary": "Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in…",
+        "title": "AWS Marketplace sellers can now set a custom disbursement frequency",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-disbursement-frequency/",
+        "summary": "AWS Marketplace sellers can now choose how often they receive disbursements by setting a custom frequency of every 2 to 14 days. Until now, sellers could choose only a daily or monthly schedule. A…",
         "date": "2026年12月17日",
         "date_iso": "2026-12-17",
         "category": "ai-tag",
@@ -395,9 +395,9 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
-        "summary": "Amazon SageMaker AI Flexible Training Plans can now be associated with more than one SageMaker AI resource type. You can run SageMaker training jobs, SageMaker HyperPod clusters, SageMaker Inference…",
+        "title": "Amazon SES introduces a health page in Virtual Deliverability Manager",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-vdm-healthpage/",
+        "summary": "Amazon Simple Email Service (SES) now offers a health page in Virtual Deliverability Manager (VDM) that gives each account a health score from 0 to 100 and shows the recommendations that lower it.…",
         "date": "2026年12月17日",
         "date_iso": "2026-12-17",
         "category": "ai-tag",
