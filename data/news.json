@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月18日 18:58 JST",
+  "updated": "2026年12月19日 00:57 JST",
   "clouds": {
     "azure": [
       {
@@ -407,6 +407,16 @@
     ],
     "gcp": [
       {
+        "title": "December 18, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_18_2026",
+        "summary": "AI Hypercomputer Feature Preview : Before you create Flex-start virtual machine (VM) instances, you can view real-time resource availability and estimated wait durations across supported GPU machine…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "GCP"
+      },
+      {
         "title": "December 17, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_17_2026",
         "summary": "Agent Assist Feature Agent Assist offers sentiment analysis version 4 in General Availability (GA). Sentiment analysis v4 uses Gemini 3.5 Flash Lite to provide multimodal audio and text sentiment…",
@@ -595,19 +605,19 @@
         "category": "database-tag",
         "cat_label": "データベース",
         "tag": "GCP"
-      },
-      {
-        "title": "November 26, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_26_2026",
-        "summary": "Gemini Other Bug fixes in VS Code Various bug fixes and minor product enhancements. Managed Service for Apache Airflow Feature Agentic upgrade check is available in Managed Airflow. Before upgrading…",
-        "date": "2026年11月26日",
-        "date_iso": "2026-11-26",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "GCP"
       }
     ],
     "oci": [
+      {
+        "title": "OCI Kubernetes Engine (OKE) support for separate default public and private load balancer subnets",
+        "link": "https://docs.oracle.com/iaas/releasenotes/conteng/conteng_Portable-subnet-selection.htm",
+        "summary": "",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "container-tag",
+        "cat_label": "コンテナ",
+        "tag": "OCI"
+      },
       {
         "title": "HeatWave: MySQL Log Export to OCI Log Analytics Now Supported on DB Systems with Read Replicas",
         "link": "https://docs.oracle.com/iaas/releasenotes/mysql-database/heatwave-logs-oci-loganalytics-read-replica.htm",
@@ -791,16 +801,6 @@
       {
         "title": "Select AI Guardrails",
         "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-12-selectai-guardrails.htm",
-        "summary": "",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
-      {
-        "title": "Select AI for Python 1.5",
-        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-12-selectai-python.htm",
         "summary": "",
         "date": "2026年12月10日",
         "date_iso": "2026-12-10",
